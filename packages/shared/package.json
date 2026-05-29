@@ -1,0 +1,20 @@
+{
+  "name": "@appforge/shared",
+  "private": true,
+  "version": "0.1.0",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./gitlab": {
+      "import": "./gitlab.js",
+      "require": "./gitlab.cjs"
+    },
+    "./gitlab.js": {
+      "import": "./gitlab.js",
+      "require": "./gitlab.cjs"
+    }
+  },
+  "scripts": {
+    "check": "node -e \"process.exit(0)\""
+  }
+}

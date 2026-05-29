@@ -1,0 +1,19 @@
+{
+  "name": "appforge-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI native low-code platform.",
+  "scripts": {
+    "dev": "npm --workspace @appforge/api run dev",
+    "start": "npm --workspace @appforge/api run start",
+    "check": "npm --workspaces run check",
+    "docker:up": "docker compose build && docker compose up",
+    "docker:recreate": "docker compose build && docker compose up --force-recreate",
+    "docker:down": "docker compose down",
+    "docker:build": "docker compose build"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

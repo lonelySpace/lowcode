@@ -1,0 +1,14 @@
+{
+  "name": "@appforge/agent-runner",
+  "private": true,
+  "version": "0.1.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/worker.js",
+    "start:once": "node src/run.js",
+    "check": "node --check src/run.js && node --check src/worker.js"
+  },
+  "dependencies": {
+    "@cursor/sdk": "^1.0.13"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@appforge/web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "check": "vite build",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@appforge/shared": "0.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-lazylog": "^4.5.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "vite": "^6.3.5"
+  }
+}
